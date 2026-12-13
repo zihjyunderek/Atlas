@@ -12,7 +12,7 @@ datasets:
     frequency: quarterly
     licence: OGDL-Taiwan-1.0
     unit: transaction
-    url_checked: null
+    url_checked: 2026-12-14            # seasons 108S1 to 115S3
 
   village_boundary:
     title: "Village (li) boundaries (村里界)"
