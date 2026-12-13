@@ -1,0 +1,6 @@
+鄉鎮市區,交易標的,土地位置建物門牌,交易年月日,建物型態,建築完成年月,建物移轉總面積平方公尺,總價元,單價元平方公尺,車位總價元,備註
+The villages and towns urban district,transaction sign,land sector position building sector house number plate,transaction year month and day,building state,construction to complete the years,building shifting total area,total price NTD,the unit price (NTD / square meter),the berth total price NTD,the note
+大安區,房地(土地+建物),臺北市大安區範例路一段1號,1130515,住宅大樓(11層含以上有電梯),1000312,100.0,30000000,300000,0,
+大安區,房地(土地+建物)+車位,臺北市大安區範例路二段2號,1130601,華廈(10層含以下有電梯),0850101,80.0,20000000,250000,2000000,親友、員工、共有人或其他特殊關係間之交易。
+信義區,土地,臺北市信義區範例段3地號,1130620,其他,,0,5000000,,0,
+信義區,建物,臺北市信義區範例街4號,abc,公寓(5樓含以下無電梯),0700101,50.0,9000000,180000,0,

@@ -1,0 +1,55 @@
+# Dataset catalogue: every dataset the atlas uses, where it comes from and under which licence.
+# Government open data are used under the Open Government Data License, version 1.0
+# (政府資料開放授權條款－第1版); attribution: the providing agency, as listed per dataset.
+# url_checked: the date the download URL was last confirmed to work (null = not yet confirmed).
+
+datasets:
+  real_price:
+    title: "Actual price registration of real-estate transactions (實價登錄)"
+    provider: "Ministry of the Interior, Department of Land Administration (內政部地政司)"
+    landing: "https://plvr.land.moi.gov.tw/DownloadOpenData"
+    download: "https://plvr.land.moi.gov.tw/DownloadSeason?season={season}&type=zip&fileName=lvr_landcsv.zip"
+    frequency: quarterly
+    licence: OGDL-Taiwan-1.0
+    unit: transaction
+    url_checked: null
+
+  village_boundary:
+    title: "Village (li) boundaries (村里界)"
+    provider: "Ministry of the Interior, National Land Surveying and Mapping Center (國土測繪中心)"
+    landing: "https://data.gov.tw"
+    download: null                     # dataset id to be confirmed on data.gov.tw
+    frequency: as published
+    licence: OGDL-Taiwan-1.0
+    unit: village polygon
+    url_checked: null
+
+  population:
+    title: "Population by statistical area and village (統計區人口)"
+    provider: "Ministry of the Interior, SEGIS (社會經濟資料服務平台)"
+    landing: "https://segis.moi.gov.tw"
+    download: null
+    frequency: monthly
+    licence: OGDL-Taiwan-1.0
+    unit: village
+    url_checked: null
+
+  transit_stations:
+    title: "Metro and bus stations (TDX)"
+    provider: "Ministry of Transportation and Communications, TDX (運輸資料流通服務)"
+    landing: "https://tdx.transportdata.tw"
+    download: null                     # API with client credentials, kept in .env
+    frequency: as published
+    licence: OGDL-Taiwan-1.0
+    unit: station point
+    url_checked: null
+
+  medical_facilities:
+    title: "Medical facilities (醫療院所)"
+    provider: "Ministry of Health and Welfare (衛生福利部)"
+    landing: "https://data.gov.tw"
+    download: null
+    frequency: as published
+    licence: OGDL-Taiwan-1.0
+    unit: facility point
+    url_checked: null
