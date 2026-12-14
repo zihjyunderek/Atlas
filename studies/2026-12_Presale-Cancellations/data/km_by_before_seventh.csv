@@ -1,0 +1,4 @@
+before_seventh,contracts,cancelled,cum_180d_pct,se_180d_pct,at_risk_180d,cum_365d_pct,se_365d_pct,at_risk_365d,cum_540d_pct,se_540d_pct,at_risk_540d
+signed after,59569,422,0.9,0.051,19539,,,0,,,0
+signed before 2024-09-20,122352,1136,0.594,0.026,70583,1.089,0.037,68171,1.618,0.054,9170
+All,181921,1558,0.685,0.024,90122,1.207,0.035,68171,1.735,0.052,9170
