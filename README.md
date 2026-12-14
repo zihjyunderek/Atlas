@@ -24,6 +24,7 @@
 
 | Study | Question | Method | Status |
 | --- | --- | --- | --- |
+| [Home prices, 2013–2026](studies/2026-12_Price-Trend/) | How has the median price per ping moved for Taiwan and the six municipalities? | Quarterly medians, every city and county | Done |
 | [Prices, rents and yields, 2019–2026](studies/2026-12_Prices-and-Rents/) | How far have prices moved in the six municipalities, and what do rents, presale contracts and building age add? | Medians per ping, parking taken out; gross yield | Done |
 | [Volume falls first](studies/2026-12_Presale-Volume-Price/) (量先崩、價未動) | After the 2024 credit tightening, did presale prices fall with volume? | Project fixed-effect price index; 2024 H1 against 2026 H1 | Done |
 | [The NT$10 million ceiling](studies/2026-12_Price-Thresholds/) (千萬天花板) | What can the youth loan still buy, and do prices bunch at mortgage-rule thresholds? | Bunching estimation at notches (Kleven & Waseem, 2013) | Done |
