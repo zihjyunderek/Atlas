@@ -7,7 +7,7 @@
 | Purpose | A PostgreSQL + PostGIS database of Taiwan urban, property and access data, with studies and interactive maps built on it |
 | Status | v0.3: dataset catalogue, schema, readers for sales, presale contracts and rents, a transaction panel of 56 seasons (2012 Q4 to 2026 Q3); five studies done, the four newest on the 2024–2026 credit tightening; transit study planned |
 | Run | `uv sync --extra dev`, `uv run pytest`, `uv run python db/00_setup.py` |
-| Outputs | `studies/{date}_{topic}/` (README, build script, data), `web/` (the study pages, published with GitHub Pages) |
+| Outputs | `studies/{date}_{topic}/` (README, build script, data), `web/` (the study pages: https://zihjyunderek.github.io/Atlas/, by GitHub Pages) |
 | Data | Government open data under the Open Government Data License, version 1.0; every source in [data/catalog.yaml](data/catalog.yaml) |
 
 ## What it holds
@@ -24,6 +24,7 @@
 
 | Study | Question | Method | Status |
 | --- | --- | --- | --- |
+| [Home prices, 2013–2026](studies/2026-12_Price-Trend/) | How has the median price per ping moved for Taiwan and the six municipalities? | Quarterly medians, every city and county; the chart on the web home page | Done |
 | [Prices, rents and yields, 2019–2026](studies/2026-12_Prices-and-Rents/) | How far have prices moved in the six municipalities, and what do rents, presale contracts and building age add? | Medians per ping, parking taken out; gross yield | Done |
 | [Volume falls first](studies/2026-12_Presale-Volume-Price/) (量先崩、價未動) | After the 2024 credit tightening, did presale prices fall with volume? | Project fixed-effect price index; 2024 H1 against 2026 H1 | Done |
 | [The NT$10 million ceiling](studies/2026-12_Price-Thresholds/) (千萬天花板) | What can the youth loan still buy, and do prices bunch at mortgage-rule thresholds? | Bunching estimation at notches (Kleven & Waseem, 2013) | Done |

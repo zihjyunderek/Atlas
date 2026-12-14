@@ -5,7 +5,7 @@
 | Item | Value |
 | --- | --- |
 | Question | After the August 2024 moral suasion on bank property lending and the September 2024 seventh round of credit controls, did presale prices fall with volume, or did volume take the whole adjustment? |
-| Data | Actual price registration (實價登錄), 56 seasons from 2012 Q4 (101S4) to 2026 Q3 (115S3), through the transaction panel (`atlas.panel`): presale contracts signed 2019-01 to 2026-07 and existing-home sales signed 2019-01 to 2026-06 in Taipei, New Taipei, Taoyuan, Taichung, Tainan, Kaohsiung, Hsinchu County and Hsinchu City |
+| Data | Actual price registration (實價登錄), 56 seasons from 2012 Q4 (101S4) to 2026 Q3 (115S3), through the transaction panel (`atlas.panel`): presale contracts signed 2019-01 to 2026-07 and existing-home sales signed 2019-01 to 2026-06 in Taipei, New Taipei, Taoyuan, Taichung, Tainan, Kaohsiung, Hsinchu County and Hsinchu City (the seven markets: Hsinchu County and City count as one) |
 | Records | 365,109 presale contracts, 957,088 existing-home sales (arm's length, residential) |
 | Run | `uv run python -m atlas.panel`, then `uv run python studies/2026-12_Presale-Volume-Price/build.py` |
 | Status | Done, 2026-12-15 |
@@ -27,7 +27,7 @@ Fixed before the estimates; the monthly counts of presale contracts had been loo
 1. **Volume took the adjustment.** Presale contracts in the seven markets fell 77% from 2024 H1 to 2026 H1 (59,739 to 13,642); existing-home sales fell 50% (77,323 to 38,810). Kaohsiung lost 90% of its presale contracts, Taichung 85%, Tainan 84%; Taipei lost 37%.
 2. **Prices did not fall.** Over the same two years the quality-adjusted presale index rose in every market, from 4.0% (Hsinchu City) to 10.9% (Taoyuan). The existing-home index moved between −2.4% (Taichung) and +4.8% (Hsinchu County). H1 holds.
 3. **Price growth stalled rather than reversed.** In the boom year (2023 H1 to 2024 H1) the existing-home index rose 7.9% (Taipei) to 17.6% (Hsinchu County); in the two years since, at most 4.8%.
-4. **Raw medians mislead.** The seven-market median presale price rose 33.7%, three times any single market, because the mix moved north: Taipei and New Taipei were 20% of contracts in 2024 H1 and 41% in 2026 H1.
+4. **Raw medians mislead.** The seven-market median presale price rose 33.7%, more than the raw median of any single market (at most 22.5%, Hsinchu County) and three times the largest quality-adjusted rise, because the mix moved north: Taipei and New Taipei were 20% of contracts in 2024 H1 and 41% in 2026 H1.
 5. **The collapse is broad.** Of 90 districts with 100 or more contracts in 2024 H1, 84% lost at least half of them. Of the 68 with enough contracts for a 2026 H1 median, 18% saw the median fall. Where the price level sat within its city hardly predicts the volume loss (Spearman 0.10); districts that lost more volume did see weaker prices (Spearman 0.32).
 
 **Reading.** Down-payment and credit constraints cut the number of buyers who can transact (Stein, 1995), while sellers who need not sell hold their asking prices (Genesove & Mayer, 2001). In presale the seller is a developer with construction loans and a schedule, so prices stop rising before they fall; the adjustment shows up first in volume, in launches deferred and in cancellations ([Presale cancellations](../2026-12_Presale-Cancellations/)).

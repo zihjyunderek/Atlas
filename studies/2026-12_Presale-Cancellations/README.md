@@ -24,7 +24,7 @@ Since 2023-07-01 a cancelled presale contract must be reported within 30 days, a
 
 ## Results
 
-1. **Each vintage cancels faster than the last (H1 holds).** Within 180 days of signing, 0.35% of 2024 Q1 contracts were cancelled (s.e. 0.05), 0.57% of Q2, 0.79% of Q3 and 1.03% of 2025 Q1. Within a year: 0.62%, 1.02% and 1.50% for 2024 Q1 to Q3.
+1. **Later vintages cancel faster (H1 holds, with one flat step).** Within 180 days of signing, 0.35% of 2024 Q1 contracts were cancelled (s.e. 0.05), 0.57% of Q2, 0.79% of Q3, 0.76% of Q4 and 1.03% of 2025 Q1. Within a year: 0.62%, 1.02% and 1.50% for 2024 Q1 to Q3.
 2. **Underwater contracts cancel three times as often (H2 holds).** Where the project's later contracts were priced more than 3% lower, 1.44% were cancelled within 180 days (s.e. 0.27), against 0.47% where later prices were higher and 0.82% where they were flat.
 3. **Kaohsiung leads.** 1.54% within 180 days and 3.26% within 540 days, twice the seven-market rate (0.69% and 1.74%); New Taipei is lowest (0.47%, 0.93%). Kaohsiung also lost the most presale volume ([Presale volume and price](../2026-12_Presale-Volume-Price/)).
 4. **Cheap homes and late signers.** Contracts up to NT$10 million cancel most (0.93% within 180 days, against 0.58% for NT$20–40 million). Contracts signed after 2024-09-20, under the new loan rules from the start, cancelled faster than those signed before (0.90% against 0.59% within 180 days).
