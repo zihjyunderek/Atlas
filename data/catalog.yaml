@@ -53,3 +53,13 @@ datasets:
     licence: OGDL-Taiwan-1.0
     unit: facility point
     url_checked: null
+
+  taiex:
+    title: "TAIEX daily close and traded value (發行量加權股價指數)"
+    provider: "Taiwan Stock Exchange (臺灣證券交易所)"
+    landing: "https://www.twse.com.tw/en/indices/taiex/mi-5min-hist.html"
+    download: null                     # copied from the Derek-portfolio repository's TWSE series; a study input only
+    frequency: daily
+    licence: "TWSE terms of use (index levels; to be confirmed against the TWSE open-data licence)"
+    unit: trading day
+    url_checked: null

@@ -12,8 +12,10 @@ authors = [{ name = "Zih Jyun Huang (Derek)", email = "derek4953098@gmail.com" }
 dependencies = [
     "numpy>=2.5.3",
     "pandas>=3.0.5",
+    "pyarrow>=26.0.1",
     "pyyaml>=6.0.3",
     "requests>=2.34.2",
+    "statsmodels>=0.14.5",
 ]
 
 [project.optional-dependencies]
