@@ -30,4 +30,5 @@ Chinese is the first language and keeps the root addresses; every page has an En
 
 - The design follows zihjyunderek.github.io: sections set off by hairlines, one serif for words and numbers, justified paragraphs, and figures in charts, tables or sentences. Styles and fonts are kept in this repository, so either site can change without the other.
 - Noto Serif TC is the Traditional Chinese face of Source Han Serif, the CJK companion of Source Serif 4, so Latin and Chinese on one line come from one design family. The full font (17 MB) is downloaded once into `data/raw/fonts/`, not in git; each build keeps only the characters the pages contain.
+- Every page and its header and footer share one column, 56rem of content (`--max-w` in `src/atlas/web/style.css`), so the edges stay in place from tab to tab.
 - Charts are SVG, drawn at three widths by the builder, and the page shows the one that fits. The small figures play when they come into view and again on hover; with reduced motion, or without script, they simply show.

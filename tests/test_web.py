@@ -103,6 +103,12 @@ def test_studies_come_out_at_weekends_one_a_day():
         assert d.weekday() == 6 or (d.weekday() in (4, 5) and d + dt.timedelta(days=1) in days)
 
 
+def test_every_page_shares_one_column(html):
+    css = (pages.WEB / "assets" / "atlas.css").read_text(encoding="utf-8")
+    assert css.count("--max-w:") == 1 and css.count("max-width: var(--max-w)") == 1
+    assert not any("<body class" in text for text in html.values())
+
+
 def test_no_study_looks_ahead(html):
     """A study is dated after its data were written, after every day it names, and after every study it links to."""
     dates = {s.slug: s.date for s in figures.studies()}

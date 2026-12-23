@@ -36,7 +36,7 @@ BASE = "https://zihjyunderek.github.io/Atlas/"
 SITE = "https://zihjyunderek.github.io/"
 PERSON = {"@type": "Person", "@id": f"{SITE}#person", "name": "Zih-Jyun (Derek) Huang", "url": SITE}
 LICENCE = "https://data.gov.tw/license"
-REVISED = "2026-12-23"               # the day the pages last changed: lastmod in the sitemap, dateModified of the studies
+REVISED = "2026-12-24"               # the day the pages last changed: lastmod in the sitemap, dateModified of the studies
 ZH_FONT = "noto-serif-tc-atlas.woff2"
 # Noto Serif TC is the CJK companion of Source Serif 4. The variable font is 17 MB; the pages ship only the
 # characters they use, weights 400 to 700.
@@ -93,7 +93,7 @@ def head(title: str, desc: str, path: str, ld: list[dict], kind: str, extra: str
 <link rel="stylesheet" href="~/assets/atlas.css">{lds}</head>"""
 
 
-def page(path: str, title: str, desc: str, active: str, main: str, ld: list[dict], scripts: tuple[str, ...] = (), cls: str = "", kind: str = "website", extra: str = "") -> str:
+def page(path: str, title: str, desc: str, active: str, main: str, ld: list[dict], scripts: tuple[str, ...] = (), kind: str = "website", extra: str = "") -> str:
     """One whole page at `path`, relative to the language root."""
     cur = lambda k: ' aria-current="page"' if k == active else ""                  # noqa: E731
     tabs = "".join(f'<a href="@/{p}"{cur(k)}>{n}</a>' for k, p, n in (("home", "", "Home"), ("data", "data/", "Data"), ("studies", "studies/", "Studies")))
@@ -102,7 +102,7 @@ def page(path: str, title: str, desc: str, active: str, main: str, ld: list[dict
     sources = t("Data: Ministry of the Interior, Ministry of Finance, Central Bank and Taiwan Stock Exchange, Open Government Data License, version 1.0.",
                 "資料：內政部、財政部、中央銀行、臺灣證券交易所，採政府資料開放授權條款第 1 版。")
     return resolve(f"""{head(title, desc, path, ld, kind, extra)}
-<body{f' class="{cls}"' if cls else ''}>
+<body>
 <header class="site-header"><div class="wrap"><a class="brand" href="@/">Atlas</a>
 <nav class="site-nav" aria-label="Main">{tabs}
 <span class="lang" role="group" aria-label="Language">{switch}</span></nav></div></header>
@@ -130,15 +130,16 @@ def skyline() -> str:
         c = 1 + sum(r.price >= b for b in qs)
         p = f'<i class="p" style="--h:{100 * r.presale / low:.1f}%"></i>' if r.presale else ""
         bars += f'<div data-m="{r.month}|{r.sale}|{r.presale}|{r.price}"><i class="a" style="--h:{100 * r.sale / top:.1f}%;--b:var(--seq-{c})"></i>{p}</div>'
-    at = lambda mon: 100 * list(m["month"]).index(mon) / len(m)                    # noqa: E731
-    years = "".join(f'<span style="left:{at(f"{y}-01"):.2f}%">{y}</span>' for y in range(2013, 2027))
+    at = list(m["month"]).index                  # a month's place in the row; the style sheet turns it into a position
+    years = "".join(f'<span style="--i:{at(f"{y}-01")}">{y}</span>' for y in range(2013, 2027))
     events = (("2016-01", t("Property income tax", "房地合一稅")), ("2021-07", t("Presale filing rules", "預售屋申報新制")), ("2023-08", t("Youth home loan", "新青安")), ("2024-09", f.seventh()))
-    marks = "".join(f'<div class="sky-mark{" r" if mon == "2024-09" else ""}" style="left:{at(mon):.2f}%"><span>{n}</span></div>' for mon, n in events)
+    marks = "".join(f'<div class="sky-mark{" r" if mon == "2024-09" else ""}" style="--i:{at(mon)}"><span>{n}</span></div>' for mon, n in events)
     names = [t(f"Under {qs[0]:.0f}", f"低於 {qs[0]:.0f}"), *(t(f"{a:.0f} to {b:.0f}", f"{a:.0f} 至 {b:.0f}") for a, b in zip(qs, qs[1:], strict=False)), t(f"{qs[-1]:.0f} and over", f"{qs[-1]:.0f} 以上")]
     legend = "".join(f'<li><i style="--k:var(--seq-{i + 1})"></i>{n}</li>' for i, n in enumerate(names))
     cap = t("Each bar is one month in Taiwan: existing-home sales above, presale contracts below in grey.", "每根長條為一個月的全台成交：上方為中古屋買賣，下方灰色為預售屋契約。")
-    return f"""<div class="sky" data-sky><div class="sky-bars">{bars}</div>{marks}</div><div class="sky-years">{years}</div>
-<div class="sky-foot"><span class="meta">{cap}</span><ul class="fig-legend"><li>{t("NT$ thousand per ping", "每坪單價，千元")}</li>{legend}</ul></div>"""
+    spans = "".join(f'<label><input type="radio" name="sky" value="{v}"{" checked" if v == "all" else ""}><span>{n}</span></label>' for v, n in (("all", "All"), ("10", "10Y"), ("5", "5Y"), ("3", "3Y")))
+    return f"""<div class="sky-box" data-sky-box style="--n:{len(m)}"><div class="sky" data-sky><div class="sky-bars">{bars}</div>{marks}</div><div class="sky-years">{years}</div>
+<div class="sky-foot"><span class="meta">{cap}</span><div class="seg per" data-sky-span role="radiogroup" aria-label="{t("Period shown", "顯示期間")}" hidden>{spans}</div><ul class="fig-legend"><li>{t("NT$ thousand per ping", "每坪單價，千元")}</li>{legend}</ul></div></div>"""
 
 
 def band(studies: list[f.Study]) -> str:
@@ -146,7 +147,7 @@ def band(studies: list[f.Study]) -> str:
     name = t("Studies", "專題研究")
     return f"""<section class="band" data-band aria-label="{name}"><div class="wrap band-head"><h2>{name}</h2><div class="band-controls">
 <button class="band-btn" type="button" data-prev aria-label="{t("Back", "往前")}" hidden>←</button><button class="band-btn" type="button" data-next aria-label="{t("Forward", "往後")}" hidden>→</button><button class="band-btn" type="button" data-toggle hidden>Pause</button><a class="band-btn" href="@/studies/">All {len(studies)} studies</a></div></div>
-<div class="band-viewport" data-viewport tabindex="0" aria-label="{t("Small figures of the studies, scroll sideways", "專題小圖，可左右捲動")}"><ul class="band-track" data-track>{tiles}</ul></div></section>"""
+<div class="wrap"><div class="band-viewport" data-viewport tabindex="0" aria-label="{t("Small figures of the studies, scroll sideways", "專題小圖，可左右捲動")}"><ul class="band-track" data-track>{tiles}</ul></div></div></section>"""
 
 
 def home(studies: list[f.Study]) -> str:
@@ -207,7 +208,7 @@ def data() -> str:
 <div data-place-box hidden><div class="place-head"><b data-place></b><span data-now></span><button class="link-b" type="button" data-clear>{t("Clear", "清除")}</button></div><div data-trend></div></div></div></div>
 <div class="ctl"><h3>{t("Export", "匯出")}</h3><div><div class="exports"><button class="btn" type="button" data-csv-now data-geo>{t("CSV, this period", "本期 CSV")}</button><button class="btn ghost" type="button" data-csv-span>{t("CSV, period picked", "所選期間 CSV")}</button><a class="btn ghost" data-csv-all data-file href="~/data/catalog.csv" download>{t("CSV, all", "完整 CSV")}</a><button class="btn ghost" type="button" data-png data-geo>{t("Map PNG", "地圖 PNG")}</button><button class="btn ghost" type="button" data-copy data-geo>{t("Copy this period", "複製本期")}</button></div>
 <p class="ctl-note" data-saved role="status"></p></div></div>
-<div class="about"><p data-note></p><p class="src" data-src></p></div></div></div></div></main>""", ld, ("data/js/catalog.js", "data/js/geo.js", "assets/atlas-data.js", "assets/data-page.js"), "wide-page")
+<div class="about"><p data-note></p><p class="src" data-src></p></div></div></div></div></main>""", ld, ("data/js/catalog.js", "data/js/geo.js", "assets/atlas-data.js", "assets/data-page.js"))
 
 
 # ── Studies ─────────────────────────────────────────────────
@@ -218,7 +219,7 @@ def listing(studies: list[f.Study]) -> str:
     ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": title, "url": base + "studies/", "description": desc, "inLanguage": HREFLANG[lang.now()], "author": PERSON,
            "hasPart": [{"@type": "Article", "headline": s.title, "url": base + s.path, "datePublished": s.date} for s in studies]}, crumbs(("Studies", "studies/"))]
     posts = "".join(f'<li class="post" data-replay><time datetime="{s.date}">{s.date}</time><div><h2><a href="@/{s.path}">{s.title}</a></h2><span class="alt" lang="{t("zh-Hant-TW", "en")}">{s.alt}</span><p>{s.summary}</p><a class="go" href="@/{s.path}">{t("Read the study", "閱讀全文")}</a></div><div class="fig-col">{f.thumb_svg(s.thumb, s.label)}</div></li>' for s in studies)
-    return page("studies/", f"{title} – Atlas", desc, "studies", f"""<main class="wrap"><header class="page-head"><h1>{title}</h1></header><ol class="posts" reversed>{posts}</ol></main>""", ld, cls="blog")
+    return page("studies/", f"{title} – Atlas", desc, "studies", f"""<main class="wrap"><header class="page-head"><h1>{title}</h1></header><ol class="posts" reversed>{posts}</ol></main>""", ld)
 
 
 def study(s: f.Study) -> str:
@@ -227,7 +228,7 @@ def study(s: f.Study) -> str:
            "inLanguage": HREFLANG[lang.now()], "author": PERSON, "publisher": PERSON, "isPartOf": {"@type": "WebSite", "name": "Atlas", "url": BASE + prefix()}, "isBasedOn": "https://plvr.land.moi.gov.tw/DownloadOpenData"},
           crumbs(("Studies", "studies/"), (s.title, s.path))]
     extra = f'<meta property="article:published_time" content="{s.date}"><meta property="article:author" content="{SITE}">'
-    return page(s.path, f"{s.title} – Atlas", s.summary, "studies", body(ARTICLES[s.slug](), s), ld, cls="blog", kind="article", extra=extra)
+    return page(s.path, f"{s.title} – Atlas", s.summary, "studies", body(ARTICLES[s.slug](), s), ld, kind="article", extra=extra)
 
 
 # ── Sitemap, font, files ────────────────────────────────────

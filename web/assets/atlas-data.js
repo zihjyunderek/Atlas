@@ -133,13 +133,15 @@
     name() {
       this.labels.replaceChildren();
       if (this.o.names === false || this.k < 0.3 || this.svg.clientWidth < 420) return;
+      const s = Math.max(1, this.H / Math.min(this.svg.clientWidth, this.svg.clientHeight));       // the names keep their size on a small map
+      this.labels.style.fontSize = `${12.5 * s}px`;
       const used = [], list = Object.entries(A.geo.d).filter(([t, d]) => d[0] && (!this.focus || A.places[t][0] === this.focus)).map(([t, d]) => [t, d, (d[5] - d[3]) * (d[6] - d[4])]).sort((a, b) => b[2] - a[2]);
       for (const [t, d] of list) {
-        const text = A.town(t), w = (en ? 7.8 : 12.4) * text.length, x = this.x + this.k * d[1], y = this.y + this.k * d[2];
-        if ((d[5] - d[3]) * this.k < w + 3 || (d[6] - d[4]) * this.k < 17 || x < w / 2 || x > this.W - w / 2 || y < 12 || y > this.H - 8) continue;
-        if (used.some((u) => Math.abs(u[0] - x) < (u[2] + w) / 2 + 2 && Math.abs(u[1] - y) < 15)) continue;
+        const text = A.town(t), w = (en ? 7.8 : 12.4) * text.length * s, x = this.x + this.k * d[1], y = this.y + this.k * d[2];
+        if ((d[5] - d[3]) * this.k < w + 3 || (d[6] - d[4]) * this.k < 17 * s || x < w / 2 || x > this.W - w / 2 || y < 12 * s || y > this.H - 8 * s) continue;
+        if (used.some((u) => Math.abs(u[0] - x) < (u[2] + w) / 2 + 2 && Math.abs(u[1] - y) < 15 * s)) continue;
         used.push([x, y, w]);
-        this.labels.append(sv('text', { x, y: y + 4, 'text-anchor': 'middle' }, text));
+        this.labels.append(sv('text', { x, y: y + 4 * s, 'text-anchor': 'middle' }, text));
       }
     }
     paint(it, vals, i, mode, br, inside) {
