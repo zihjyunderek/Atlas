@@ -149,11 +149,14 @@ def main() -> None:
     lp = pd.DataFrame(rows)
     lp.round(4).to_csv(OUT / "local_projections.csv", index=False)
 
-    levels = []
-    for series, start in (("sale", START), ("presale", "2021-07-01")):
-        y = m[series].dropna()
-        levels.append(level_model(y[y.index >= start], m).assign(series=series))
-    pd.concat(levels).rename_axis("term").reset_index().round(4).to_csv(OUT / "level_model.csv", index=False)
+    # the return over the twelve months to t runs to the end of the month the homes were sold in;
+    # the lagged version ends a month earlier, so all of it was known when the month began
+    for name, x in (("level_model", m), ("level_model_lagged", m.assign(ret_12m=m["ret_12m"].shift(1)))):
+        levels = []
+        for series, start in (("sale", START), ("presale", "2021-07-01")):
+            y = m[series].dropna()
+            levels.append(level_model(y[y.index >= start], x).assign(series=series))
+        pd.concat(levels).rename_axis("term").reset_index().round(4).to_csv(OUT / f"{name}.csv", index=False)
 
     # rolling two-year correlation of the monthly TAIEX return with the volume change
     corr = pd.DataFrame({s: np.log(m[s]).diff().rolling(24).corr(m["ret_1m"]) for s in ("presale", "sale")})

@@ -7,14 +7,16 @@
 | Question | How much of the market can the NT$10 million youth home loan (新青安, from 2023-08-01) still finance, and do prices bunch below the thresholds in Taiwan's mortgage rules? |
 | Data | Actual price registration (實價登錄) through `atlas.panel`: existing-home sales and presale contracts signed 2013-01 to 2026-07 in the seven markets (six municipalities, Hsinchu County, Hsinchu City); arm's length, cancelled contracts out, presale deliveries in the sales file out |
 | Run | `uv run python -m atlas.panel`, then `uv run python studies/2026-12_Price-Thresholds/build.py` |
-| Status | Done, 2026-12-15 |
+| Status | Done |
 
 ## The thresholds
 
 | Threshold | Rule | Notch or kink |
 | --- | --- | --- |
-| NT$10 million | Youth-loan cap on the **loan**, at up to 80% of the price; homes up to NT$12.5 million are financed in full at the subsidised rate | A kink in the subsidy, not in the price; also the round number buyers search by |
+| NT$10 million | Youth-loan cap on the **loan**, 2023-08-01 to 2026-07-31, at up to 80% of the price; homes up to NT$12.5 million are financed in full at the subsidised rate | A kink in the subsidy, not in the price; also the round number buyers search by |
 | High-priced home (高價住宅) | Taipei NT$70 million, New Taipei NT$60 million, elsewhere NT$40 million: loan-to-value cap 40%, then **30% from 2024-09-20** (seventh round), no grace period | A notch: one dollar over the line can halve the loan |
+
+The sample ends on the last day of that youth loan. A new version took over on 1 August 2026 (up to NT$12 million for newly married couples, NT$15 million for families with children under age), and on 18 December 2026 the high-priced cap went back to 40% with each line NT$10 million higher; both are outside these data.
 
 ## Pre-registered design
 

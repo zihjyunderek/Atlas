@@ -7,7 +7,7 @@
 | Records | 718,372 existing sales, 326,451 presale contracts, 149,252 whole-unit leases after cleaning |
 | Run | `uv run python studies/2026-12_Prices-and-Rents/build.py` (downloads what is missing into `data/raw/`, about 450 MB) |
 | Outputs | `data/*.csv`, listed below |
-| Status | Done, 2026-12-14 |
+| Status | Done |
 
 ## Method
 
