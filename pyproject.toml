@@ -10,6 +10,7 @@ readme = "README.md"
 requires-python = ">=3.14"
 authors = [{ name = "Zih Jyun Huang (Derek)", email = "derek4953098@gmail.com" }]
 dependencies = [
+    "fonttools[woff]>=4.60",
     "numpy>=2.5.3",
     "pandas>=3.0.5",
     "pyarrow>=26.0.1",
