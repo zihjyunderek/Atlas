@@ -384,7 +384,7 @@ html[lang='en'] .ctl { grid-template-columns: 4.6rem minmax(0, 1fr); }
 .files td:last-child, .files th:last-child { text-align: right; }
 
 /* ---- Home: the names, a month of transactions per bar, the studies ---- */
-.open { --sky-h: 21.5rem; }
+.open { --sky-h: clamp(11rem, calc(100svh - 24rem), 15rem); }          /* the whole chart, legend included, on the first screen */
 .open-head { padding-top: clamp(2rem, 4vw, 3rem); }
 .open h1 { font-size: clamp(1.9rem, 3.6vw, 2.6rem); line-height: 1.2; font-weight: 700; }
 .open .alt-name { margin-top: 0.5rem; font-size: var(--fs-section); line-height: 1.5; color: var(--ink-2); }
@@ -404,7 +404,6 @@ html[lang='en'] .ctl { grid-template-columns: 4.6rem minmax(0, 1fr); }
 .sky-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.3rem 1.5rem; padding-top: 0.9rem; }
 .sky-foot .fig-legend { margin: 0; }
 @media (max-width: 860px) {
-  .open { --sky-h: 15rem; }
   .sky-bars > div { padding-right: 0; }
   .sky-years span:nth-child(even), .sky-mark:nth-of-type(odd) span { display: none; }
 }
