@@ -161,6 +161,14 @@ def home(studies: list[f.Study]) -> str:
 
 
 # ── Data ────────────────────────────────────────────────────
+def described(c: dict) -> str:
+    """A data item in one paragraph for its Dataset markup; Google accepts 50 to 5,000 characters."""
+    first, last = when(c["p"][0]), when(c["p"][-1])
+    where = t("by district, county and Taiwan, ", "各行政區、縣市與全台，") if c["geo"] else ""
+    return t(f"{c['note']}. Unit: {c['unit']}, {where}{c['freq']}, {first} to {last}. Source: {c['src']}, Open Government Data License, version 1.0.",
+             f"{c['note']}。單位為 {c['unit']}，{where}{c['freq']}，{first} 至 {last}。來源：{c['src']}，採政府資料開放授權條款第 1 版。")
+
+
 def data() -> str:
     cat = catalogue()
     towns = len(json.loads((ROOT / "data" / "geo" / "tw_towns.json").read_text(encoding="utf-8"))["places"])
@@ -178,7 +186,7 @@ def data() -> str:
              f"{len(cat)} 項台灣房市資料，細到行政區：房價、買賣量、預售屋、租金、收益率、所得、人口與房貸，可在地圖上查詢並下載 CSV。")
     url = BASE + prefix() + "data/"
     ld = [{"@context": "https://schema.org", "@type": "DataCatalog", "name": t("Atlas housing data", "Atlas 房市資料"), "url": url, "description": desc, "inLanguage": HREFLANG[lang.now()], "creator": PERSON,
-           "dataset": [{"@type": "Dataset", "name": f"{c['name']}{t(', ', '，')}{c['unit']}", "description": f"{c['note']}{t('. ', '。')}{c['src']}{t('.', '。')}", "url": f"{url}#{c['t']}", "creator": PERSON, "license": LICENCE, "isAccessibleForFree": True, "spatialCoverage": "Taiwan",
+           "dataset": [{"@type": "Dataset", "name": f"{c['name']}{t(', ', '，')}{c['unit']}", "description": described(c), "url": f"{url}#{c['t']}", "creator": PERSON, "license": LICENCE, "isAccessibleForFree": True, "spatialCoverage": "Taiwan",
                         "temporalCoverage": f"{c['p'][0][:4]}/{c['p'][-1][:4]}", "distribution": {"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": f"{BASE}data/{c['t']}.csv"}} for c in cat]},
           crumbs(("Data", "data/"))]
     to = t("to", "至")

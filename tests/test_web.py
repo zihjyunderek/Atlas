@@ -2,6 +2,7 @@
 
 import calendar
 import datetime as dt
+import json
 import re
 from html.parser import HTMLParser
 
@@ -84,6 +85,15 @@ def test_house_rules(html):
         assert not {"\u00b7", "\u30fb"} & set(text), f"{k}: middle dot"
         assert not re.search(r"#[0-9A-Fa-f]{6}\b", shown(text)), f"{k}: colour outside the style sheet"
         assert not re.search(r">nan|>None<", text), k
+
+
+def test_dataset_markup_is_one_google_accepts(html):
+    """Search Console, 2026-12-15: a Dataset description outside 50 to 5,000 characters is an invalid item."""
+    for k in ("data/index.html", "en/data/index.html"):
+        blocks = re.findall(r'<script type="application/ld\+json">(.*?)</script>', html[k], re.S)
+        items = next(b for b in map(json.loads, blocks) if b["@type"] == "DataCatalog")["dataset"]
+        assert items and all(50 <= len(i["description"]) <= 5000 for i in items), k
+        assert len({i["name"] for i in items}) == len(items), f"{k}: two datasets with one name"
 
 
 def test_studies_come_out_at_weekends_one_a_day():

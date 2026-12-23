@@ -11,7 +11,7 @@ Atlas is its own site: its own repository, deployment and pages. It shares the h
 | Title and description | `<title>` and `<meta name="description">` in the page's language, written by `src/atlas/web/pages.py` |
 | Canonical address | `<link rel="canonical">` to the page itself, always with a trailing slash; the two language copies are alternates, not duplicates |
 | Social cards | Open Graph (with `og:locale` and its alternate) and Twitter tags |
-| Structured data | JSON-LD: `WebSite` on Home, `DataCatalog` with one `Dataset` per item on Data, `CollectionPage` on Studies, `Article` and `BreadcrumbList` on each study, with `inLanguage`; the author is the same `Person` (`https://zihjyunderek.github.io/#person`) as on the personal site |
+| Structured data | JSON-LD: `WebSite` on Home, `DataCatalog` with one `Dataset` per item on Data (each description 50 to 5,000 characters, the limit Google sets; `tests/test_web.py` checks it), `CollectionPage` on Studies, `Article` and `BreadcrumbList` on each study, with `inLanguage`; the author is the same `Person` (`https://zihjyunderek.github.io/#person`) as on the personal site |
 | Sitemap | `web/sitemap.xml`: 16 addresses (8 pages in two languages), rebuilt with the pages; `lastmod` is the day the pages last changed (`REVISED` in `pages.py`) |
 | robots.txt | Crawlers read only the one at the host root, so it lives in the personal site (`public/robots.txt`) and lists the Atlas sitemap too |
 | Links | Atlas links to the personal site in its top bar; the personal site's Atlas project page links to the study site |
@@ -35,6 +35,12 @@ The property, its verification and its history stay, because they belong to the 
 - Rebuild and push: `uv run python web/build.py`, commit `web/`, push. The Pages workflow deploys within a few minutes and the sitemap's dates follow `REVISED` in `src/atlas/web/pages.py`, set to the day of the change.
 - A new study page is picked up from the sitemap on Google's next visit. To hurry it, inspect its address in the Atlas property and press Request indexing.
 - Check **Pages** (under Indexing) now and then: "Crawled, currently not indexed" on a new page usually clears within weeks; "Duplicate without user-selected canonical" means an address without the trailing slash was linked somewhere.
+
+## When Search Console reports a structured-data issue
+
+- An address under `/Atlas/` is reported twice, in the Atlas property and in the personal site's, because the personal property covers everything under its prefix. The page to fix is here in both cases; the personal site carries no `Dataset`.
+- 2026-12-15, "Invalid string length in field description": the Chinese Home of that day described its one `Dataset` in 42 characters. Since 2026-12-23 the datasets are on Data, described by `described()` in `src/atlas/web/pages.py`.
+- After the fix is live: open the report (**Datasets**, under Enhancements) in each property, open the issue and press **Validate fix**. The check takes up to two weeks. The markup is read by Google Dataset Search; the pages' ordinary search results do not depend on it.
 
 ## What not to do
 
