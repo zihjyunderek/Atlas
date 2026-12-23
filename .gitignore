@@ -27,3 +27,5 @@ data/raw/
 # The transaction panel is rebuilt from data/raw/ by `python -m atlas.panel` (about 90 MB)
 data/staged/real_price/
 data/staged/real_price_tw/
+# Every county, rebuilt by `python -m atlas.counties` (about 35 MB)
+data/staged/market_tw/

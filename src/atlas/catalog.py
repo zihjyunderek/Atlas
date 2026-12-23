@@ -43,6 +43,17 @@ def load(path: Path = CATALOG) -> dict[str, Dataset]:
     return out
 
 
+def _name(ds: Dataset, fmt: dict[str, str]) -> str:
+    suffix = "-".join(f"{k}{v}" for k, v in sorted(fmt.items())) or "file"
+    return f"{ds.key}_{suffix}.bin"
+
+
+def newest(ds: Dataset, **fmt: str) -> Path | None:
+    """The newest copy of one file already in data/raw/, or None."""
+    found = sorted((RAW / ds.key).glob(f"*/{_name(ds, fmt)}"))
+    return found[-1] if found else None
+
+
 def download(ds: Dataset, timeout: int = 120, **fmt: str) -> Path:
     """Fetch one file of `ds` into data/raw/<key>/<today>/ with a provenance record.
 
@@ -61,8 +72,7 @@ def download(ds: Dataset, timeout: int = 120, **fmt: str) -> Path:
     target.mkdir(parents=True, exist_ok=True)
     resp = requests.get(url, timeout=timeout)
     resp.raise_for_status()
-    suffix = "-".join(f"{k}{v}" for k, v in sorted(fmt.items())) or "file"
-    out = target / f"{ds.key}_{suffix}.bin"
+    out = target / _name(ds, fmt)
     out.write_bytes(resp.content)
     meta = {"url": url, "bytes": len(resp.content), "sha256": hashlib.sha256(resp.content).hexdigest(),
             "provider": ds.provider, "licence": ds.licence, "downloaded": date.today().isoformat()}

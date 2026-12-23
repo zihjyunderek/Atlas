@@ -34,6 +34,56 @@ datasets:
     unit: village
     url_checked: null
 
+  household_registration:
+    title: "Households and population by single year of age, by village (村里戶數、單一年齡人口)"
+    provider: "Ministry of the Interior, Department of Household Registration (內政部戶政司)"
+    landing: "https://data.gov.tw/dataset/77132"
+    download: "https://www.ris.gov.tw/rs-opendata/api/v1/datastore/ODRP014/{ym}?page={page}"
+    frequency: monthly
+    licence: OGDL-Taiwan-1.0
+    unit: village
+    url_checked: 2026-12-23            # ROC months 10712 to 11511, four pages each
+
+  land_area:
+    title: "Population density by town, with land area (各鄉鎮市區人口密度)"
+    provider: "Ministry of the Interior, Department of Household Registration (內政部戶政司)"
+    landing: "https://data.gov.tw/dataset/8410"
+    download: "https://opdadm.moi.gov.tw/api/v1/no-auth/resource/api/dataset/D1450798-F85B-4063-9761-A24B8929A684/resource/B7938B44-1E42-4ED2-A980-31629877B152/download"
+    frequency: yearly
+    licence: OGDL-Taiwan-1.0
+    unit: town
+    url_checked: 2026-12-23            # the 2025 file (ROC 114)
+
+  income_tax:
+    title: "Comprehensive income by village, from individual income tax returns (綜稅綜合所得總額)"
+    provider: "Ministry of Finance, Fiscal Information Agency (財政部財政資訊中心)"
+    landing: "https://data.gov.tw/dataset/103066"
+    download: "https://www.fia.gov.tw/WEB/fia/ias/ias{year}/{year}_165-9.csv"
+    frequency: yearly
+    licence: OGDL-Taiwan-1.0
+    unit: village
+    url_checked: 2026-12-23            # ROC years 101 to 112
+
+  housing_loans:
+    title: "New loans of the five major banks, amounts and rates (五大銀行新承做放款金額與利率)"
+    provider: "Central Bank of the Republic of China (Taiwan) (中央銀行)"
+    landing: "https://data.gov.tw/dataset/6551"
+    download: "https://www.cbc.gov.tw/public/data/OpenData/經研處/EH45M01.csv"
+    frequency: monthly
+    licence: OGDL-Taiwan-1.0
+    unit: month, national
+    url_checked: 2026-12-23
+
+  town_boundary:
+    title: "Town boundaries (鄉鎮市區界線)"
+    provider: "Ministry of the Interior, National Land Surveying and Mapping Center (內政部國土測繪中心)"
+    landing: "https://data.gov.tw/dataset/7441"
+    download: null                     # read from the npm package taiwan-atlas 2021.9.20 (MIT), see atlas.geometry
+    frequency: as published
+    licence: OGDL-Taiwan-1.0
+    unit: town polygon
+    url_checked: 2026-12-23
+
   transit_stations:
     title: "Metro and bus stations (TDX)"
     provider: "Ministry of Transportation and Communications, TDX (運輸資料流通服務)"

@@ -120,7 +120,7 @@ def sales(zf: zipfile.ZipFile, letter: str, presale: bool = False) -> pd.DataFra
     return df.loc[ok].reset_index(drop=True)
 
 
-def rents(zf: zipfile.ZipFile, letter: str) -> pd.DataFrame:
+def rents(zf: zipfile.ZipFile, letter: str, cities: dict[str, str] = CITIES) -> pd.DataFrame:
     """Whole-unit residential leases of one city in one season, NT$ per ping per month.
 
     Raises:
@@ -132,7 +132,7 @@ def rents(zf: zipfile.ZipFile, letter: str) -> pd.DataFrame:
             "車位面積平方公尺", "車位總額元", "備註", "出租型態"]
     _require(raw, cols, name)
     df = pd.DataFrame({
-        "city": CITIES[letter],
+        "city": cities[letter],
         "district": raw["鄉鎮市區"].str.strip(),
         "date": raw["租賃年月日"].map(roc_to_date),
         "home_type": _home_type(raw["建物型態"]),

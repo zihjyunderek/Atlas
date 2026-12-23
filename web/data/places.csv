@@ -1,0 +1,366 @@
+﻿code,county,town,county_en,town_en
+10017010,基隆市,中正區,Keelung,Zhongzheng
+10017020,基隆市,七堵區,Keelung,Qidu
+10017030,基隆市,暖暖區,Keelung,Nuannuan
+10017040,基隆市,仁愛區,Keelung,Ren'ai
+10017050,基隆市,中山區,Keelung,Zhongshan
+10017060,基隆市,安樂區,Keelung,Anle
+10017070,基隆市,信義區,Keelung,Xinyi
+63000010,臺北市,松山區,Taipei,Songshan
+63000020,臺北市,信義區,Taipei,Xinyi
+63000030,臺北市,大安區,Taipei,Da'an
+63000040,臺北市,中山區,Taipei,Zhongshan
+63000050,臺北市,中正區,Taipei,Zhongzheng
+63000060,臺北市,大同區,Taipei,Datong
+63000070,臺北市,萬華區,Taipei,Wanhua
+63000080,臺北市,文山區,Taipei,Wenshan
+63000090,臺北市,南港區,Taipei,Nangang
+63000100,臺北市,內湖區,Taipei,Neihu
+63000110,臺北市,士林區,Taipei,Shilin
+63000120,臺北市,北投區,Taipei,Beitou
+65000010,新北市,板橋區,New Taipei,Banqiao
+65000020,新北市,三重區,New Taipei,Sanchong
+65000030,新北市,中和區,New Taipei,Zhonghe
+65000040,新北市,永和區,New Taipei,Yonghe
+65000050,新北市,新莊區,New Taipei,Xinzhuang
+65000060,新北市,新店區,New Taipei,Xindian
+65000070,新北市,樹林區,New Taipei,Shulin
+65000080,新北市,鶯歌區,New Taipei,Yingge
+65000090,新北市,三峽區,New Taipei,Sanxia
+65000100,新北市,淡水區,New Taipei,Tamsui
+65000110,新北市,汐止區,New Taipei,Xizhi
+65000120,新北市,瑞芳區,New Taipei,Ruifang
+65000130,新北市,土城區,New Taipei,Tucheng
+65000140,新北市,蘆洲區,New Taipei,Luzhou
+65000150,新北市,五股區,New Taipei,Wugu
+65000160,新北市,泰山區,New Taipei,Taishan
+65000170,新北市,林口區,New Taipei,Linkou
+65000180,新北市,深坑區,New Taipei,Shenkeng
+65000190,新北市,石碇區,New Taipei,Shiding
+65000200,新北市,坪林區,New Taipei,Pinglin
+65000210,新北市,三芝區,New Taipei,Sanzhi
+65000220,新北市,石門區,New Taipei,Shimen
+65000230,新北市,八里區,New Taipei,Bali
+65000240,新北市,平溪區,New Taipei,Pingxi
+65000250,新北市,雙溪區,New Taipei,Shuangxi
+65000260,新北市,貢寮區,New Taipei,Gongliao
+65000270,新北市,金山區,New Taipei,Jinshan
+65000280,新北市,萬里區,New Taipei,Wanli
+65000290,新北市,烏來區,New Taipei,Wulai
+68000010,桃園市,桃園區,Taoyuan,Taoyuan
+68000020,桃園市,中壢區,Taoyuan,Zhongli
+68000030,桃園市,大溪區,Taoyuan,Daxi
+68000040,桃園市,楊梅區,Taoyuan,Yangmei
+68000050,桃園市,蘆竹區,Taoyuan,Luzhu
+68000060,桃園市,大園區,Taoyuan,Dayuan
+68000070,桃園市,龜山區,Taoyuan,Guishan
+68000080,桃園市,八德區,Taoyuan,Bade
+68000090,桃園市,龍潭區,Taoyuan,Longtan
+68000100,桃園市,平鎮區,Taoyuan,Pingzhen
+68000110,桃園市,新屋區,Taoyuan,Xinwu
+68000120,桃園市,觀音區,Taoyuan,Guanyin
+68000130,桃園市,復興區,Taoyuan,Fuxing
+10018000,新竹市,新竹市,Hsinchu City,Hsinchu City
+10004010,新竹縣,竹北市,Hsinchu County,Zhubei
+10004020,新竹縣,竹東鎮,Hsinchu County,Zhudong
+10004030,新竹縣,新埔鎮,Hsinchu County,Xinpu
+10004040,新竹縣,關西鎮,Hsinchu County,Guanxi
+10004050,新竹縣,湖口鄉,Hsinchu County,Hukou
+10004060,新竹縣,新豐鄉,Hsinchu County,Xinfeng
+10004070,新竹縣,芎林鄉,Hsinchu County,Qionglin
+10004080,新竹縣,橫山鄉,Hsinchu County,Hengshan
+10004090,新竹縣,北埔鄉,Hsinchu County,Beipu
+10004100,新竹縣,寶山鄉,Hsinchu County,Baoshan
+10004110,新竹縣,峨眉鄉,Hsinchu County,Emei
+10004120,新竹縣,尖石鄉,Hsinchu County,Jianshi
+10004130,新竹縣,五峰鄉,Hsinchu County,Wufeng
+10005010,苗栗縣,苗栗市,Miaoli,Miaoli
+10005020,苗栗縣,苑裡鎮,Miaoli,Yuanli
+10005030,苗栗縣,通霄鎮,Miaoli,Tongxiao
+10005040,苗栗縣,竹南鎮,Miaoli,Zhunan
+10005050,苗栗縣,頭份市,Miaoli,Toufen
+10005060,苗栗縣,後龍鎮,Miaoli,Houlong
+10005070,苗栗縣,卓蘭鎮,Miaoli,Zhuolan
+10005080,苗栗縣,大湖鄉,Miaoli,Dahu
+10005090,苗栗縣,公館鄉,Miaoli,Gongguan
+10005100,苗栗縣,銅鑼鄉,Miaoli,Tongluo
+10005110,苗栗縣,南庄鄉,Miaoli,Nanzhuang
+10005120,苗栗縣,頭屋鄉,Miaoli,Touwu
+10005130,苗栗縣,三義鄉,Miaoli,Sanyi
+10005140,苗栗縣,西湖鄉,Miaoli,Xihu
+10005150,苗栗縣,造橋鄉,Miaoli,Zaoqiao
+10005160,苗栗縣,三灣鄉,Miaoli,Sanwan
+10005170,苗栗縣,獅潭鄉,Miaoli,Shitan
+10005180,苗栗縣,泰安鄉,Miaoli,Tai'an
+66000010,臺中市,中區,Taichung,Central
+66000020,臺中市,東區,Taichung,East
+66000030,臺中市,南區,Taichung,South
+66000040,臺中市,西區,Taichung,West
+66000050,臺中市,北區,Taichung,North
+66000060,臺中市,西屯區,Taichung,Xitun
+66000070,臺中市,南屯區,Taichung,Nantun
+66000080,臺中市,北屯區,Taichung,Beitun
+66000090,臺中市,豐原區,Taichung,Fengyuan
+66000100,臺中市,東勢區,Taichung,Dongshi
+66000110,臺中市,大甲區,Taichung,Dajia
+66000120,臺中市,清水區,Taichung,Qingshui
+66000130,臺中市,沙鹿區,Taichung,Shalu
+66000140,臺中市,梧棲區,Taichung,Wuqi
+66000150,臺中市,后里區,Taichung,Houli
+66000160,臺中市,神岡區,Taichung,Shengang
+66000170,臺中市,潭子區,Taichung,Tanzi
+66000180,臺中市,大雅區,Taichung,Daya
+66000190,臺中市,新社區,Taichung,Xinshe
+66000200,臺中市,石岡區,Taichung,Shigang
+66000210,臺中市,外埔區,Taichung,Waipu
+66000220,臺中市,大安區,Taichung,Da'an
+66000230,臺中市,烏日區,Taichung,Wuri
+66000240,臺中市,大肚區,Taichung,Dadu
+66000250,臺中市,龍井區,Taichung,Longjing
+66000260,臺中市,霧峰區,Taichung,Wufeng
+66000270,臺中市,太平區,Taichung,Taiping
+66000280,臺中市,大里區,Taichung,Dali
+66000290,臺中市,和平區,Taichung,Heping
+10007010,彰化縣,彰化市,Changhua,Changhua
+10007020,彰化縣,鹿港鎮,Changhua,Lukang
+10007030,彰化縣,和美鎮,Changhua,Hemei
+10007040,彰化縣,線西鄉,Changhua,Xianxi
+10007050,彰化縣,伸港鄉,Changhua,Shengang
+10007060,彰化縣,福興鄉,Changhua,Fuxing
+10007070,彰化縣,秀水鄉,Changhua,Xiushui
+10007080,彰化縣,花壇鄉,Changhua,Huatan
+10007090,彰化縣,芬園鄉,Changhua,Fenyuan
+10007100,彰化縣,員林市,Changhua,Yuanlin
+10007110,彰化縣,溪湖鎮,Changhua,Xihu
+10007120,彰化縣,田中鎮,Changhua,Tianzhong
+10007130,彰化縣,大村鄉,Changhua,Dacun
+10007140,彰化縣,埔鹽鄉,Changhua,Puyan
+10007150,彰化縣,埔心鄉,Changhua,Puxin
+10007160,彰化縣,永靖鄉,Changhua,Yongjing
+10007170,彰化縣,社頭鄉,Changhua,Shetou
+10007180,彰化縣,二水鄉,Changhua,Ershui
+10007190,彰化縣,北斗鎮,Changhua,Beidou
+10007200,彰化縣,二林鎮,Changhua,Erlin
+10007210,彰化縣,田尾鄉,Changhua,Tianwei
+10007220,彰化縣,埤頭鄉,Changhua,Pitou
+10007230,彰化縣,芳苑鄉,Changhua,Fangyuan
+10007240,彰化縣,大城鄉,Changhua,Dacheng
+10007250,彰化縣,竹塘鄉,Changhua,Zhutang
+10007260,彰化縣,溪州鄉,Changhua,Xizhou
+10008010,南投縣,南投市,Nantou,Nantou
+10008020,南投縣,埔里鎮,Nantou,Puli
+10008030,南投縣,草屯鎮,Nantou,Caotun
+10008040,南投縣,竹山鎮,Nantou,Zhushan
+10008050,南投縣,集集鎮,Nantou,Jiji
+10008060,南投縣,名間鄉,Nantou,Mingjian
+10008070,南投縣,鹿谷鄉,Nantou,Lugu
+10008080,南投縣,中寮鄉,Nantou,Zhongliao
+10008090,南投縣,魚池鄉,Nantou,Yuchi
+10008100,南投縣,國姓鄉,Nantou,Guoxing
+10008110,南投縣,水里鄉,Nantou,Shuili
+10008120,南投縣,信義鄉,Nantou,Xinyi
+10008130,南投縣,仁愛鄉,Nantou,Ren'ai
+10009010,雲林縣,斗六市,Yunlin,Douliu
+10009020,雲林縣,斗南鎮,Yunlin,Dounan
+10009030,雲林縣,虎尾鎮,Yunlin,Huwei
+10009040,雲林縣,西螺鎮,Yunlin,Xiluo
+10009050,雲林縣,土庫鎮,Yunlin,Tuku
+10009060,雲林縣,北港鎮,Yunlin,Beigang
+10009070,雲林縣,古坑鄉,Yunlin,Gukeng
+10009080,雲林縣,大埤鄉,Yunlin,Dabi
+10009090,雲林縣,莿桐鄉,Yunlin,Citong
+10009100,雲林縣,林內鄉,Yunlin,Linnei
+10009110,雲林縣,二崙鄉,Yunlin,Erlun
+10009120,雲林縣,崙背鄉,Yunlin,Lunbei
+10009130,雲林縣,麥寮鄉,Yunlin,Mailiao
+10009140,雲林縣,東勢鄉,Yunlin,Dongshi
+10009150,雲林縣,褒忠鄉,Yunlin,Baozhong
+10009160,雲林縣,臺西鄉,Yunlin,Taixi
+10009170,雲林縣,元長鄉,Yunlin,Yuanchang
+10009180,雲林縣,四湖鄉,Yunlin,Sihu
+10009190,雲林縣,口湖鄉,Yunlin,Kouhu
+10009200,雲林縣,水林鄉,Yunlin,Shuilin
+10020000,嘉義市,嘉義市,Chiayi City,Chiayi City
+10010010,嘉義縣,太保市,Chiayi County,Taibao
+10010020,嘉義縣,朴子市,Chiayi County,Puzi
+10010030,嘉義縣,布袋鎮,Chiayi County,Budai
+10010040,嘉義縣,大林鎮,Chiayi County,Dalin
+10010050,嘉義縣,民雄鄉,Chiayi County,Minxiong
+10010060,嘉義縣,溪口鄉,Chiayi County,Xikou
+10010070,嘉義縣,新港鄉,Chiayi County,Xingang
+10010080,嘉義縣,六腳鄉,Chiayi County,Liujiao
+10010090,嘉義縣,東石鄉,Chiayi County,Dongshi
+10010100,嘉義縣,義竹鄉,Chiayi County,Yizhu
+10010110,嘉義縣,鹿草鄉,Chiayi County,Lucao
+10010120,嘉義縣,水上鄉,Chiayi County,Shuishang
+10010130,嘉義縣,中埔鄉,Chiayi County,Zhongpu
+10010140,嘉義縣,竹崎鄉,Chiayi County,Zhuqi
+10010150,嘉義縣,梅山鄉,Chiayi County,Meishan
+10010160,嘉義縣,番路鄉,Chiayi County,Fanlu
+10010170,嘉義縣,大埔鄉,Chiayi County,Dapu
+10010180,嘉義縣,阿里山鄉,Chiayi County,Alishan
+67000010,臺南市,新營區,Tainan,Xinying
+67000020,臺南市,鹽水區,Tainan,Yanshui
+67000030,臺南市,白河區,Tainan,Baihe
+67000040,臺南市,柳營區,Tainan,Liuying
+67000050,臺南市,後壁區,Tainan,Houbi
+67000060,臺南市,東山區,Tainan,Dongshan
+67000070,臺南市,麻豆區,Tainan,Madou
+67000080,臺南市,下營區,Tainan,Xiaying
+67000090,臺南市,六甲區,Tainan,Liujia
+67000100,臺南市,官田區,Tainan,Guantian
+67000110,臺南市,大內區,Tainan,Danei
+67000120,臺南市,佳里區,Tainan,Jiali
+67000130,臺南市,學甲區,Tainan,Xuejia
+67000140,臺南市,西港區,Tainan,Xigang
+67000150,臺南市,七股區,Tainan,Qigu
+67000160,臺南市,將軍區,Tainan,Jiangjun
+67000170,臺南市,北門區,Tainan,Beimen
+67000180,臺南市,新化區,Tainan,Xinhua
+67000190,臺南市,善化區,Tainan,Shanhua
+67000200,臺南市,新市區,Tainan,Xinshi
+67000210,臺南市,安定區,Tainan,Anding
+67000220,臺南市,山上區,Tainan,Shanshang
+67000230,臺南市,玉井區,Tainan,Yujing
+67000240,臺南市,楠西區,Tainan,Nanxi
+67000250,臺南市,南化區,Tainan,Nanhua
+67000260,臺南市,左鎮區,Tainan,Zuozhen
+67000270,臺南市,仁德區,Tainan,Rende
+67000280,臺南市,歸仁區,Tainan,Guiren
+67000290,臺南市,關廟區,Tainan,Guanmiao
+67000300,臺南市,龍崎區,Tainan,Longqi
+67000310,臺南市,永康區,Tainan,Yongkang
+67000320,臺南市,東區,Tainan,East
+67000330,臺南市,南區,Tainan,South
+67000340,臺南市,北區,Tainan,North
+67000350,臺南市,安南區,Tainan,Annan
+67000360,臺南市,安平區,Tainan,Anping
+67000370,臺南市,中西區,Tainan,West Central
+64000010,高雄市,鹽埕區,Kaohsiung,Yancheng
+64000020,高雄市,鼓山區,Kaohsiung,Gushan
+64000030,高雄市,左營區,Kaohsiung,Zuoying
+64000040,高雄市,楠梓區,Kaohsiung,Nanzi
+64000050,高雄市,三民區,Kaohsiung,Sanmin
+64000060,高雄市,新興區,Kaohsiung,Xinxing
+64000070,高雄市,前金區,Kaohsiung,Qianjin
+64000080,高雄市,苓雅區,Kaohsiung,Lingya
+64000090,高雄市,前鎮區,Kaohsiung,Qianzhen
+64000100,高雄市,旗津區,Kaohsiung,Qijin
+64000110,高雄市,小港區,Kaohsiung,Xiaogang
+64000120,高雄市,鳳山區,Kaohsiung,Fengshan
+64000130,高雄市,林園區,Kaohsiung,Linyuan
+64000140,高雄市,大寮區,Kaohsiung,Daliao
+64000150,高雄市,大樹區,Kaohsiung,Dashu
+64000160,高雄市,大社區,Kaohsiung,Dashe
+64000170,高雄市,仁武區,Kaohsiung,Renwu
+64000180,高雄市,鳥松區,Kaohsiung,Niaosong
+64000190,高雄市,岡山區,Kaohsiung,Gangshan
+64000200,高雄市,橋頭區,Kaohsiung,Qiaotou
+64000210,高雄市,燕巢區,Kaohsiung,Yanchao
+64000220,高雄市,田寮區,Kaohsiung,Tianliao
+64000230,高雄市,阿蓮區,Kaohsiung,Alian
+64000240,高雄市,路竹區,Kaohsiung,Luzhu
+64000250,高雄市,湖內區,Kaohsiung,Hunei
+64000260,高雄市,茄萣區,Kaohsiung,Qieding
+64000270,高雄市,永安區,Kaohsiung,Yong'an
+64000280,高雄市,彌陀區,Kaohsiung,Mituo
+64000290,高雄市,梓官區,Kaohsiung,Ziguan
+64000300,高雄市,旗山區,Kaohsiung,Qishan
+64000310,高雄市,美濃區,Kaohsiung,Meinong
+64000320,高雄市,六龜區,Kaohsiung,Liugui
+64000330,高雄市,甲仙區,Kaohsiung,Jiaxian
+64000340,高雄市,杉林區,Kaohsiung,Shanlin
+64000350,高雄市,內門區,Kaohsiung,Neimen
+64000360,高雄市,茂林區,Kaohsiung,Maolin
+64000370,高雄市,桃源區,Kaohsiung,Taoyuan
+64000380,高雄市,那瑪夏區,Kaohsiung,Namaxia
+10013010,屏東縣,屏東市,Pingtung,Pingtung
+10013020,屏東縣,潮州鎮,Pingtung,Chaozhou
+10013030,屏東縣,東港鎮,Pingtung,Donggang
+10013040,屏東縣,恆春鎮,Pingtung,Hengchun
+10013050,屏東縣,萬丹鄉,Pingtung,Wandan
+10013060,屏東縣,長治鄉,Pingtung,Changzhi
+10013070,屏東縣,麟洛鄉,Pingtung,Linluo
+10013080,屏東縣,九如鄉,Pingtung,Jiuru
+10013090,屏東縣,里港鄉,Pingtung,Ligang
+10013100,屏東縣,鹽埔鄉,Pingtung,Yanpu
+10013110,屏東縣,高樹鄉,Pingtung,Gaoshu
+10013120,屏東縣,萬巒鄉,Pingtung,Wanluan
+10013130,屏東縣,內埔鄉,Pingtung,Neipu
+10013140,屏東縣,竹田鄉,Pingtung,Zhutian
+10013150,屏東縣,新埤鄉,Pingtung,Xinpi
+10013160,屏東縣,枋寮鄉,Pingtung,Fangliao
+10013170,屏東縣,新園鄉,Pingtung,Xinyuan
+10013180,屏東縣,崁頂鄉,Pingtung,Kanding
+10013190,屏東縣,林邊鄉,Pingtung,Linbian
+10013200,屏東縣,南州鄉,Pingtung,Nanzhou
+10013210,屏東縣,佳冬鄉,Pingtung,Jiadong
+10013220,屏東縣,琉球鄉,Pingtung,Liuqiu
+10013230,屏東縣,車城鄉,Pingtung,Checheng
+10013240,屏東縣,滿州鄉,Pingtung,Manzhou
+10013250,屏東縣,枋山鄉,Pingtung,Fangshan
+10013260,屏東縣,三地門鄉,Pingtung,Sandimen
+10013270,屏東縣,霧臺鄉,Pingtung,Wutai
+10013280,屏東縣,瑪家鄉,Pingtung,Majia
+10013290,屏東縣,泰武鄉,Pingtung,Taiwu
+10013300,屏東縣,來義鄉,Pingtung,Laiyi
+10013310,屏東縣,春日鄉,Pingtung,Chunri
+10013320,屏東縣,獅子鄉,Pingtung,Shizi
+10013330,屏東縣,牡丹鄉,Pingtung,Mudan
+10002010,宜蘭縣,宜蘭市,Yilan,Yilan
+10002020,宜蘭縣,羅東鎮,Yilan,Luodong
+10002030,宜蘭縣,蘇澳鎮,Yilan,Su'ao
+10002040,宜蘭縣,頭城鎮,Yilan,Toucheng
+10002050,宜蘭縣,礁溪鄉,Yilan,Jiaoxi
+10002060,宜蘭縣,壯圍鄉,Yilan,Zhuangwei
+10002070,宜蘭縣,員山鄉,Yilan,Yuanshan
+10002080,宜蘭縣,冬山鄉,Yilan,Dongshan
+10002090,宜蘭縣,五結鄉,Yilan,Wujie
+10002100,宜蘭縣,三星鄉,Yilan,Sanxing
+10002110,宜蘭縣,大同鄉,Yilan,Datong
+10002120,宜蘭縣,南澳鄉,Yilan,Nan'ao
+10015010,花蓮縣,花蓮市,Hualien,Hualien
+10015020,花蓮縣,鳳林鎮,Hualien,Fenglin
+10015030,花蓮縣,玉里鎮,Hualien,Yuli
+10015040,花蓮縣,新城鄉,Hualien,Xincheng
+10015050,花蓮縣,吉安鄉,Hualien,Ji'an
+10015060,花蓮縣,壽豐鄉,Hualien,Shoufeng
+10015070,花蓮縣,光復鄉,Hualien,Guangfu
+10015080,花蓮縣,豐濱鄉,Hualien,Fengbin
+10015090,花蓮縣,瑞穗鄉,Hualien,Ruisui
+10015100,花蓮縣,富里鄉,Hualien,Fuli
+10015110,花蓮縣,秀林鄉,Hualien,Xiulin
+10015120,花蓮縣,萬榮鄉,Hualien,Wanrong
+10015130,花蓮縣,卓溪鄉,Hualien,Zhuoxi
+10014010,臺東縣,臺東市,Taitung,Taitung
+10014020,臺東縣,成功鎮,Taitung,Chenggong
+10014030,臺東縣,關山鎮,Taitung,Guanshan
+10014040,臺東縣,卑南鄉,Taitung,Beinan
+10014050,臺東縣,鹿野鄉,Taitung,Luye
+10014060,臺東縣,池上鄉,Taitung,Chishang
+10014070,臺東縣,東河鄉,Taitung,Donghe
+10014080,臺東縣,長濱鄉,Taitung,Changbin
+10014090,臺東縣,太麻里鄉,Taitung,Taimali
+10014100,臺東縣,大武鄉,Taitung,Dawu
+10014110,臺東縣,綠島鄉,Taitung,Ludao
+10014120,臺東縣,海端鄉,Taitung,Haiduan
+10014130,臺東縣,延平鄉,Taitung,Yanping
+10014140,臺東縣,金峰鄉,Taitung,Jinfeng
+10014150,臺東縣,達仁鄉,Taitung,Daren
+10014160,臺東縣,蘭嶼鄉,Taitung,Lanyu
+10016010,澎湖縣,馬公市,Penghu,Magong
+10016020,澎湖縣,湖西鄉,Penghu,Huxi
+10016030,澎湖縣,白沙鄉,Penghu,Baisha
+10016040,澎湖縣,西嶼鄉,Penghu,Xiyu
+10016050,澎湖縣,望安鄉,Penghu,Wang'an
+10016060,澎湖縣,七美鄉,Penghu,Qimei
+09020010,金門縣,金城鎮,Kinmen,Jincheng
+09020020,金門縣,金沙鎮,Kinmen,Jinsha
+09020030,金門縣,金湖鎮,Kinmen,Jinhu
+09020040,金門縣,金寧鄉,Kinmen,Jinning
+09020050,金門縣,烈嶼鄉,Kinmen,Lieyu
+09020060,金門縣,烏坵鄉,Kinmen,Wuqiu
+09007010,連江縣,南竿鄉,Lienchiang,Nangan
+09007020,連江縣,北竿鄉,Lienchiang,Beigan
+09007030,連江縣,莒光鄉,Lienchiang,Juguang
+09007040,連江縣,東引鄉,Lienchiang,Dongyin
